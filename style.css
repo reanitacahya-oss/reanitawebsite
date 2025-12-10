@@ -1,0 +1,254 @@
+body {
+  font-family: Arial;
+  background: #cfefff;
+  text-align: center;
+  padding: 50px;
+}
+
+h1 {
+  color: #0eb1fc;
+}
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(18, 188, 255);
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+}
+
+nav .logo {
+    color: rgb(207, 235, 248);
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+@media(max-width: 600px){
+    nav u1 {
+        flex-direction: coloumn; /*jadi menu vertikal di HP*/
+        gap: 10px;
+        text-align: center;
+    }
+    .logo {
+        height: 35px;
+    }
+}
+
+nav ul li a {
+    color: rgb(207, 235, 248);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #65c5f9;
+}
+
+/* Section biar keliatan */
+section {
+    padding: 80px 20px;
+    min-height: 100vh;
+}
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    min-height: 80vh;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #022570;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    padding: 12px 20px;
+    background: rgb(0, 32, 101);
+    color: rgb(191, 226, 255);
+    text-decoration: none;
+    border-radius: 8px;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.cta-btn.secondary {
+    background: rgb(222, 242, 252);
+    color: rgb(0, 32, 101);
+    border: 2px solid rgb(0, 41, 88);
+}
+
+.cta-btn:hover {
+    opacity: 0.8;
+}
+
+/* HERO IMAGE */
+.hero-img img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ABOUT SECTION */
+.about-container {
+    padding: 60px 40px;
+    max-width: 800px;
+    margin: auto;
+}
+
+#about h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+#about p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+#about h2 {
+    margin-top: 25px;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.skills-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skills-list li {
+    background: #defcfc;
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Judul kecil "My Skills" dan "Interest"  */
+.sub-title{
+    font-size: 24px;  /*Ukuran sama*/
+    color :#0eb1fc
+}
+nav {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+nav .logo {
+    height: 40px;  /* ukuran logo */
+    margin-right: 20px;
+}
+
+#contact{
+    padding: 60px 20px
+}
+
+.closing-text {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #001370;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #bcd0ff;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    height: 100px;
+}
+
+.contact-form button {
+    padding: 12px;
+    background: #1E90FF;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #1876d3;
+}
+
+.social-links {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.social-links a {
+    color: #1E90FF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE UNTUK HP */
+@media (max-width: 600px) {
+
+    /* NAVBAR */
+    nav {
+        flex-direction: column;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .logo {
+        height: 40px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero img {
+        width: 150px;
+        margin-top: 20px;
+    }
+}
